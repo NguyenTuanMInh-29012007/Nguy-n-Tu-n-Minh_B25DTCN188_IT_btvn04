@@ -1,0 +1,83 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Trang-1" id="rlgNvunrqdPcR4kAWPbr">
+    <mxGraphModel dx="1389" dy="963" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qjJnTjBEcdygceBKk73P-1" value="BẮT&amp;nbsp; ĐẦU&lt;div&gt;VÀO CỬA HÀNG&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="359" y="130" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="419" y="281" as="targetPoint" />
+            <mxPoint x="419" y="211" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="qjJnTjBEcdygceBKk73P-5" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="419" y="421" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-5" value="ĐI TÌM MÓN&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="359" y="291" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-10" value="CÓ" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="330" y="441" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-11" value="KHÔNG" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="420" y="511" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1" target="rNNnRT_2km6HJ76rahh_-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="479" y="567.6999999999999" as="targetPoint" />
+            <mxPoint x="417.970695970696" y="482.23333333333335" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="418" y="462" />
+              <mxPoint x="479" y="462" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="qjJnTjBEcdygceBKk73P-13" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="551" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-13" value="KIỂM TRA ĐỒ ĐÓ CÓ HAY&amp;nbsp;" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="379" y="420" width="80" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="qjJnTjBEcdygceBKk73P-20" value="KẾT THÚC" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="359" y="731" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="rNNnRT_2km6HJ76rahh_-1" target="rNNnRT_2km6HJ76rahh_-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-1" value="MUA MÓN ĐỒ" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="259" y="551" width="120" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="rNNnRT_2km6HJ76rahh_-2" target="qjJnTjBEcdygceBKk73P-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-2" value="THANH TOÁN" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="259" y="650" width="120" height="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="rNNnRT_2km6HJ76rahh_-5" target="qjJnTjBEcdygceBKk73P-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="519.6666666666666" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="rNNnRT_2km6HJ76rahh_-5" target="qjJnTjBEcdygceBKk73P-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-5" value="HỎI NHÂN VIÊN" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="479" y="545" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-7" value="CÓ" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="510" y="398" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rNNnRT_2km6HJ76rahh_-9" value="KHÔNG" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="510" y="677.5" width="70" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
